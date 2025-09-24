@@ -1,3 +1,25 @@
+## 🧰 Tech Stack del Proyecto
+
+<p align="center">
+  <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=000" />
+  <img alt="Excel" src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=fff" />
+  <img alt="Python" src="https://cdn.simpleicons.org/python/3776AB" height="40" />
+  <img alt="pandas" src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=fff" />
+  <img alt="Git" src="https://cdn.simpleicons.org/git/F05032" height="40" />
+  <img alt="GitHub" src="https://cdn.simpleicons.org/github/ffffff" height="40" />
+  <img alt="Canva" src="https://cdn.simpleicons.org/canva/00C4CC" height="40" />
+</p>
+
+
+<p align="center">
+  <img alt="Power Query (M)" src="https://img.shields.io/badge/Power%20Query%20(M)-ETL%20en%20Power%20BI-2b2b2b?labelColor=111&style=for-the-badge" />
+  <img alt="DAX" src="https://img.shields.io/badge/DAX-Data%20Analysis%20Expressions-2b2b2b?labelColor=111&style=for-the-badge" />
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-Transformaciones%20y%20Consultas-2b2b2b?labelColor=111&style=for-the-badge" />
+</p>
+
+
+
+
 Análisis del Comportamiento
  de Clientes en E-Commerce
   
